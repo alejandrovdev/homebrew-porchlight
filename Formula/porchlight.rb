@@ -2,8 +2,8 @@ class Porchlight < Formula
   desc "Keep Claude Code sessions ready on your Mac for the Claude mobile app"
   homepage "https://github.com/alejandrovdev/porchlight"
   url "https://github.com/alejandrovdev/porchlight.git",
-      tag:      "v1.1.2",
-      revision: "740c7c1a823c5d6d9c6a1d71bd1a978171de9cd5"
+      tag:      "v1.1.3",
+      revision: "c6cf6f8470def9f24ee19cfe861197da25fbe85f"
   license "MIT"
   head "https://github.com/alejandrovdev/porchlight.git", branch: "main"
 
